@@ -39,7 +39,16 @@ Leave it like that please
 
 
 # issues
+## 2_1-Primavera.md - 
+                                                                 
+* empty figure captions [Fig: ... ];                                                                                                                                 
+* empty table: [Table 1: ...]                                                                                                          * Formula not formating well: Total number of sabirs (Maya) = 125 \* $\frac{SV(WP)}{12,500}$ + 200 \*    $\frac{SV(CC)}{5,000}$ = 15 + 40 = 55 sabirs   
 
+Might need MathML 
+
+Missing image                                                                                                                                                           
+[Fig. 1: Reversal of Fortune: Garden of Virtual Kinship. Photo credit: Shasti O’Leary Soudant.]                                                                                     
+[Fig. 2: Reversal of Fortune: Desiring Subjects, Desiring Plants.]  
 
 ## Change Author Name Syntax
 Current (wrong) author name syntax: `# Saskia Sassen` 
