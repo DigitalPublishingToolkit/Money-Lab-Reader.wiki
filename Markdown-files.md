@@ -4,11 +4,45 @@
 * fill markdown with missing metadata
 
 
-# issues
-## Author name in h1
-Author's name is in h1. It will mean it will create a chapter.
+# TO DO - Miriam & Patricia
 
-It maybe should **move to p or h3**
+### Questions: 
+* sections titles are all-caps or like normal title, e.g. "This is a Title" ? (This is relative to 0_1-colophon_ML.md)
+
+## All articles
+* place Author name, article title, keywords and abstract on metadata section
+
+* remove hyperlinks in Footnotes - hyperlinlks' URLs are in most (all?) cases wrong.
+e.g. 1_5-Ross.md: `[^1]: Thomas Piketty, *Capital in the Twenty-First Century,*  [http://elsa.berkeley.edu/\~saez/saez-UStopincomes-2012.pdf](../customXml/item1.xml)`   
+
+../customXml/item1.xml is not a online resources
+
+
+### 0_1-colophon_ML.md
+This file needs to be structured
+* Add headings 2 to the file, at sections, such as CONTENTS, Author Biographies, Author Biographies, etc
+
+### 0_2-Sassen.md
+* What is this BYLINE at the end? is it meant as a footnote?
+
+
+
+
+# issues
+## URL hyperlinks
+* hyperlinlks' URLs are in most (all?) cases wrong.
+e.g. 1_5-Ross.md
+`[^1]: Thomas Piketty, *Capital in the Twenty-First Century,*  [http://elsa.berkeley.edu/\~saez/saez-UStopincomes-2012.pdf](../customXml/item1.xml)`   
+
+
+
+## Change Author Name Syntax
+Current (wrong) author name syntax: `# Saskia Sassen` 
+
+Correct author name syntax: `### Saskia Sassen {.author}` 
+
+
+
 
 
 In some of the manuscripts (.docx), after the pandoc conversion to markdown the file has numbered headings
