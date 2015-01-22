@@ -39,6 +39,10 @@ Leave it like that please
 
 
 # issues
+
+## missing images:
+search mardown for "<!--"  - indicates notes on missing images
+
 ## 2_1-Primavera.md - 
                                                                  
 * empty figure captions [Fig: ... ];                                                                                                                                 
@@ -46,11 +50,8 @@ Leave it like that please
 
 Might need MathML 
 
-Missing image                                                                                                                                                           
-[Fig. 1: Reversal of Fortune: Garden of Virtual Kinship. Photo credit: Shasti O’Leary Soudant.]                                                                                     
-[Fig. 2: Reversal of Fortune: Desiring Subjects, Desiring Plants.]  
 
-## Change Author Name Syntax
+## Changed Author Name Syntax
 Current (wrong) author name syntax: `# Saskia Sassen` 
 
 Correct author name syntax: `### Saskia Sassen {.author}` 
