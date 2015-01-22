@@ -25,7 +25,8 @@ This file needs to be structured
 ### 0_2-Sassen.md
 * What is this BYLINE at the end? is it meant as a footnote?
 
-
+## Be Aware: I am changing the author name syntax from: `# Saskia Sassen` to `### Saskia Sassen {.author}` 
+Leave it like that please 
 
 
 # issues
