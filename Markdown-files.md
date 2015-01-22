@@ -4,11 +4,20 @@
 * fill markdown with missing metadata
 
 
-# TO DO - Miriam & Patricia
 
-### Questions: 
+# Questions: 
 * sections titles are all-caps or like normal title, e.g. "This is a Title" ? (This is relative to 0_1-colophon_ML.md)
 
+# TO DO - Andre
+## unlink URL hyperlinks - leaving only [name] - **via script**
+  
+* hyperlinlks' URLs are in most (all?) cases wrong.
+e.g. 1_5-Ross.md
+`[^1]: Thomas Piketty, *Capital in the Twenty-First Century,*  [http://elsa.berkeley.edu/\~saez/saez-UStopincomes-2012.pdf](../customXml/item1.xml)`   
+
+
+
+# TO DO - Miriam & Patricia
 ## All articles
 * place Author name, article title, keywords and abstract on metadata section
 
@@ -30,11 +39,6 @@ Leave it like that please
 
 
 # issues
-## URL hyperlinks
-* hyperlinlks' URLs are in most (all?) cases wrong.
-e.g. 1_5-Ross.md
-`[^1]: Thomas Piketty, *Capital in the Twenty-First Century,*  [http://elsa.berkeley.edu/\~saez/saez-UStopincomes-2012.pdf](../customXml/item1.xml)`   
-
 
 
 ## Change Author Name Syntax
